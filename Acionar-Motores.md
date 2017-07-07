@@ -20,7 +20,7 @@ No laboratório de robótica do IFRN campus santa cruz, atualmente, nos temos di
 
 Na figura abaixo é possível observar como deve ser feita uma ligação simplificada dos motores com o Arduino.
 
-![teste](https://drive.google.com/drive/u/0/folders/0B_6J94TGAU3od2ZkMnJHT3dwV00)
+![teste](https://goo.gl/photos/LFsHhnQ6JhSu8mpz6)
 
 ## Exemplo de utilização ## 
 
