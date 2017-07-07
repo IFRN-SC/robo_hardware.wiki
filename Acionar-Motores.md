@@ -15,9 +15,12 @@ Com a função acima é possível acionar até dois motores DC. A velocidade de 
 
 ## Conexão dos motores ao Arduino ## 
 
-Na figura abaixo é possível observar como deve ser feita a ligação dos motores com o Arduino.
+De forma geral, motores consomem mais corrente do que as portas digitais de um arduino podem fornecer, por causa disso, ao ligar um motor diretamente nas portas digitais do arduino pode ser que motor não consiga ser acionado. Para contornar esse problema nos podemos ligar o arduino com um circuito amplificador de corrente como uma ponte h e só depois realizar a ligação com os motores. 
+No laboratório de robótica do IFRN campus santa cruz, atualmente, nos temos disponíveis dois tipos de ponte H: [L298](http://blog.vidadesilicio.com.br/arduino/modulo-ponte-h-l298n-arduino/) e a HG768. 
 
-![teste](https://github.com/lennedy/robo_hardware_doc/blob/master/arduino%20motor.jpg)
+Na figura abaixo é possível observar como deve ser feita uma ligação simplificada dos motores com o Arduino.
+
+![teste](https://drive.google.com/drive/u/0/folders/0B_6J94TGAU3od2ZkMnJHT3dwV00)
 
 ## Exemplo de utilização ## 
 
