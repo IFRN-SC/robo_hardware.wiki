@@ -13,6 +13,13 @@ Com a função acima é possível acionar até dois motores DC. A velocidade de 
 | 0             | 30             | Motor esquerdo parado e motor direito movendo-se com 30% da velocidade máxima
 | 0             | -30            | Motor direito parado e motor esquerdo movendo-se com 30% da velocidade máxima em sentido contrário
 
+## Conexão dos motores ao Arduino ## 
+
 Na figura abaixo é possível observar como deve ser feita a ligação dos motores com o Arduino.
 
 ![teste](https://github.com/lennedy/robo_hardware_doc/blob/master/arduino%20motor.jpg)
+
+## Exemplo de utilização ## 
+
+Segue um exemplo de utilização da função acionarMotores:
+[Ligar Motores](https://github.com/lennedy/robo_hardware/blob/master/examples/LigarMotor/LigarMotor.ino)
