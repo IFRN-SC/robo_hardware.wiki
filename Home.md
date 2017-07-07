@@ -8,7 +8,11 @@ Esta é uma biblioteca desenvolvida para robôs de duas rodas.
 
 A biblioteca em questão foi desenvolvida em c++ para ser utilizada com as plataformas arduino uno, arduino pro mini e arduino mega. Foi desenvolvida para robôs com sensores e atuadores como: sensores de reflentância (ou linha), sensores de cor, sensores de toque, motores DC e servo motores.
 
-Esta biblioteca
+### Instalação da Biblioteca ###
+
+A instalação da biblioteca na ide do Arduino poderá ser feira diretamente pela interface gráfica assim como também pela copia de arquivos para a pasta do Arduino. Para que a instalação em ambos os casos ocorra corretamente é necessário fazer o download da biblioteca do github através do [link](https://github.com/lennedy/robo_hardware). Depois de fazer o download será necessário que se remova do nome do arquivo o termo ```-marster``` tanto do arquivo .zip baixado como da pasta que está dentro do arquivo .zip .
+
+#### Instalação pela IDE #### 
 
 ### Funcionalidades atuais existentes na biblioteca: ###
 
