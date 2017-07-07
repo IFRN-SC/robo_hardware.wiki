@@ -27,5 +27,21 @@ Na figura abaixo é possível observar como deve ser feita a ligação dos motor
 
 ## Exemplo de utilização ## 
 
+```c++
+#include <robo_hardware.h>
+#include <Servo.h>
+
+void setup(){
+  robo.configurar(false);
+}
+
+void loop(){
+  robo.acionar(50,50);
+}
+```
+
+Nas duas primeiras linhas do código são adicionadas duas bibliotecas ```robo_hardware.h``` e ```Servo.h``` estas duas bibliotecas são utilizadas pelo objeto ```robo```.
+Dentro da função setup está o comando ```robo.configurar(false)``` que é utilizado para realizar as configurações iniciais do objeto ```robo```.
+
 Segue um exemplo de utilização da função acionarMotores:
 [Ligar Motores](https://github.com/lennedy/robo_hardware/blob/master/examples/LigarMotor/LigarMotor.ino)
