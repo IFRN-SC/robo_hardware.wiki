@@ -1,12 +1,14 @@
 # Acionar motores #
 
-Esta funcionalidade da biblioteca robo_hardware foi implementada pela função:
+Esta funcionalidade da biblioteca robo_hardware é implementada pela função:
 
 `void acionarMotores(float MotorEsq, float MotorDir)`
 
-Com a função acima é possível acionar até dois motores DC. A velocidade de rotação é determinada através das variáveis MotorEsq e MotorDir. Essas variáveis aceitam valores reais de -100 até 100. Por exemplo, se enviarmos para a função os valores 60 para o MotorEsq e 0 para o motor MotorDir significa que o motor esquerdo deve girar a 60% de sua velocidade e que o motor direito deverá ficar parado.
+Com a função acima é possível acionar até dois motores DC. A velocidade de rotação é determinada através das variáveis MotorEsq e MotorDir. Essas variáveis aceitam valores reais que podem variar de -100.0 até 100.0 . Por exemplo, se enviarmos para a função os valores: 60 para o MotorEsq e 0 para o motor MotorDir, significa que o motor esquerdo será acionado a 60% de sua velocidade máxima e que o motor direito ficará parado.
 
-| MotorEsq      | MotorDir      | Explicação |
+Na tabela abaixo está mais alguns exemplos de como o motor se comportará para cada valor enviado a função acionarMotores.
+
+| MotorEsq      | MotorDir      | Comportamento dos motores |
 | ------------- | ------------- | ------------- |
 | 50            | 0             | Motor direito parado e motor esquerdo movendo-se com 50% da velocidade máxima |
 | -50           | 0             | Motor direito parado e motor esquerdo movendo-se com 50% da velocidade máxima em sentido contrário
