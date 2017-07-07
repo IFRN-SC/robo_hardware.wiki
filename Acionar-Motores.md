@@ -36,12 +36,15 @@ void setup(){
 }
 
 void loop(){
-  robo.acionar(50,50);
+  robo.acionarMotores(50,50);
 }
 ```
 
 Nas duas primeiras linhas do código são adicionadas duas bibliotecas ```robo_hardware.h``` e ```Servo.h``` estas duas bibliotecas são utilizadas pelo objeto ```robo```.
+
 Dentro da função setup está o comando ```robo.configurar(false)``` que é utilizado para realizar as configurações iniciais do objeto ```robo```.
+
+Dentro do loop é enviado repetidamente o comando para acionar os motores DC
 
 Segue um exemplo de utilização da função acionarMotores:
 [Ligar Motores](https://github.com/lennedy/robo_hardware/blob/master/examples/LigarMotor/LigarMotor.ino)
