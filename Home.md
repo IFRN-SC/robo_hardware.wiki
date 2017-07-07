@@ -6,8 +6,8 @@ A biblioteca robo_hardware pretende ser uma interface amigável para uso das div
 ### Funcionalidades atuais existentes na biblioteca: ###
 
 >1. [[Acionar Motores|Acionar Motores]]
->2. Ler Sensores de Linha (refletância)
->3. Ler Sensores de Cor
+>2. [[Ler Sensores de Linha (Refletância)| Sensor Refletância]]
+>3. [[Ler Sensores de Cor| Sensor de Cor]]
  
 
 
