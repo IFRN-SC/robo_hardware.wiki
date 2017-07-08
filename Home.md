@@ -10,7 +10,9 @@ A biblioteca em questão foi desenvolvida em c++ para ser utilizada com as plata
 
 ### Instalação da Biblioteca ###
 
-A instalação da biblioteca na ide do Arduino poderá ser feira diretamente pela interface gráfica assim como também pela copia de arquivos para a pasta do Arduino. Para que a instalação em ambos os casos ocorra corretamente é necessário fazer o download da biblioteca do github através do [link](https://github.com/lennedy/robo_hardware). Depois de fazer o download será necessário que se remova do nome do arquivo o termo ```-master``` tanto do arquivo .zip baixado como da pasta que está dentro do arquivo .zip .
+A instalação da biblioteca na ide do Arduino poderá ser feira diretamente pela interface gráfica assim como também pela copia de arquivos para a pasta do Arduino. Para que a instalação em ambos os casos ocorra corretamente é necessário fazer o download da biblioteca do github através do [link](https://github.com/lennedy/robo_hardware). 
+
+Importante: Depois de fazer o download será necessário que se remova o termo ```-master``` tanto do arquivo .zip baixado como da pasta que está dentro do .zip .
 
 #### Instalação pela IDE #### 
 Segue alguns exemplos de como realizar a instalação da biblioteca pela IDE.
