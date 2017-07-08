@@ -16,8 +16,8 @@ Importante: Depois de fazer o download será necessário que se remova o termo `
 
 #### Instalação pela IDE #### 
 Segue alguns exemplos de como realizar a instalação da biblioteca pela IDE.
-* [site1](https://www.robocore.net/tutoriais/adicionando-bibliotecas-na-ide-arduino.html)
-* [site2](http://labdegaragem.com/profiles/blogs/tutorial-arduino-instalando-bibliotecas) 
+* [Site Robocore](https://www.robocore.net/tutoriais/adicionando-bibliotecas-na-ide-arduino.html)
+* [Site Labgaragem](http://labdegaragem.com/profiles/blogs/tutorial-arduino-instalando-bibliotecas) 
 * [video](https://www.youtube.com/watch?v=C1U4KvMbhJk)
 
 ### Funcionalidades atuais existentes na biblioteca: ###
