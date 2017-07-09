@@ -29,12 +29,12 @@ RGB getRGBDireito();
 
 ### Funções de Acionamento de Motores ###
 
-* [[ Motores DC | Acionar Motores ]]
+#### [[ Motores DC | Acionar Motores ]] ####
 
 ```c++
 void acionarMotores(float percetualMotorEsquerdo, float percetualMotorDireito);
 ```
-* [[ Servo Motores | Acionar Servo Motores ]]
+#### [[ Servo Motores | Acionar Servo Motores ]] ####
 
 ```c++
 void acionarServoGarra1(float angulo);
