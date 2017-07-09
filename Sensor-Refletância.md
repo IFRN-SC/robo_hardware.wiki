@@ -33,4 +33,34 @@ Para mais informações sobre esse sensor acessar: [link1](https://totalarduino.
 Atualmente o laboratório de robótica possui dois tipos diferentes de sensores tcrt5000 um já montado em uma placa de circuito impresso assim como também somente os LEDs emissor e receptor infravermelho. Na figura abaixo é possível observar como duas placas com os sensores tcrt5000 são conectadas ao Arduino UNO. O sensor deve ter o seu pino analógico A0 conectado no Arduino nas portas A0 e A1 como pode ser visto na figura abaixo. Além disso, o sensor tem o pino GND conectado no pino GND do Arduino e o Vcc conectado ao pino 5V do Arduino.
 
 ![TCRT5000](https://github.com/lennedy/robo_hardware_doc/blob/master/TCRT5000_unopng.png)
-### Conexão do Sensor com o Arduino ###
+
+### Exemplo de Utilização ###
+
+O código abaixo tem o objetivo de ligar o led do arduino se o sensor esquerdo vir branco e desligar o led se o sensor vir preto.
+
+```c++
+
+#include <robo_hardware.h>
+#include <Servo.h>
+
+#define LED 13
+#define SEPARACAO_BRANCO_PRETO 45
+
+void setup(){
+  robo.configuracao(false);
+}
+
+void loop(){
+
+  if(robo.lerSensorLinhaEsq() > SEPARACAO_BRANCO_PRETO){
+    digitalWrite(LED, HIGH);
+  }
+  else{
+    digitalWrite(LED, LOW);
+  }
+}
+
+```
+Nas duas primeiras linhas do código são adicionadas duas bibliotecas ``` robo_hardware.h ``` e ``` Servo.h ``` estas duas bibliotecas são utilizadas pelo objeto ```robo```. Nas linhas seguintes, dentro da função setup, está o comando ```robo.configurar(false)``` que é utilizado para realizar as configurações iniciais do objeto ```robo```. Dentro da função loop existe um if que compara o retorno de ```robo.lerSensorLinhaEsq()``` com a constante ```SEPARACAO_BRANCO_PRETO```. Se o retorno for maior que a constante significa que o sensor está vendo branco e por causa disso o led é ligado. Se não, significa que o sensor está vendo preto e, portanto, o led deve ser desligado.
+
+Segue no [link](https://github.com/lennedy/robo_hardware/blob/master/examples/LerSensor/LerSensor.ino) outro exemplo de utilização da função ```lerSensorLinhaEsq()``` e ```lerSensorLinhaDir()```: [Ler Sensor](https://github.com/lennedy/robo_hardware/blob/master/examples/LerSensor/LerSensor.ino)
