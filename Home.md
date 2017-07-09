@@ -8,19 +8,19 @@ Esta é uma biblioteca desenvolvida para robôs de duas rodas.
 
 A biblioteca em questão foi desenvolvida em c++ para ser utilizada com as plataformas arduino uno, arduino pro mini e arduino mega. Foi desenvolvida para robôs com sensores e atuadores como: sensores de reflentância (ou linha), sensores de cor, sensores de toque, motores DC e servo motores.
 
-### Instalação da Biblioteca ###
+## Instalação da Biblioteca ##
 
 A instalação da biblioteca na ide do Arduino poderá ser feira diretamente pela interface gráfica assim como também pela copia de arquivos para a pasta do Arduino. Para que a instalação em ambos os casos ocorra corretamente é necessário fazer o download da biblioteca do github através do [link](https://github.com/lennedy/robo_hardware). 
 
-Importante: Depois de fazer o download será necessário que se remova o termo ```-master``` tanto do arquivo .zip baixado como da pasta que está dentro do .zip .
+**Importante: Depois de fazer o download será necessário que se remova o termo ```-master``` tanto do arquivo .zip baixado como da pasta que está dentro do .zip** .
 
-#### Instalação pela IDE #### 
+### Instalação pela IDE ### 
 Segue alguns exemplos de como realizar a instalação da biblioteca pela IDE.
 * [Site Robocore](https://www.robocore.net/tutoriais/adicionando-bibliotecas-na-ide-arduino.html)
 * [Site Labgaragem](http://labdegaragem.com/profiles/blogs/tutorial-arduino-instalando-bibliotecas) 
 * [video](https://www.youtube.com/watch?v=C1U4KvMbhJk)
 
-### Funcionalidades atuais existentes na biblioteca: ###
+## Funcionalidades atuais existentes na biblioteca: ##
 
 >1. [[Acionar Motores|Acionar Motores]]
 >2. [[Ler Sensores de Linha (Refletância)| Sensor Refletância]]
