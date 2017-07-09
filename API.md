@@ -1,16 +1,15 @@
 ## Funções da biblioteca robo_hardware ##
 
-### Funções de configuração ###
+###  [[Funções de configuração | Configuração]]
+ ###
 
- *  [[configurar() | Configuração]]
 ```c++ 
 void configurar(bool habilitar_garra=true); 
 ```
 
-### Funções de leitura de sensores ###
+### Funções de leitura de sensores ### 
 
-* [[Sensores de refletância|Sensor Refletância]] 
-
+####  [[Sensores de Refletância |Sensor Refletância]] ####
 ```c++
 int lerSensorDeLinha(int sensor); 
 float lerSensorLinhaEsq();
@@ -18,7 +17,7 @@ float lerSensorLinhaDir();
 
 ```
 
-* [[Sensores de Cor|Sensor de Cor]] 
+#### [[Sensores de Cor|Sensor de Cor]] ####
 
 ```c++
 HSV getHSVEsquerdo(); 
