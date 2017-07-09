@@ -1,4 +1,4 @@
-# Funções da biblioteca robo_hardware #
+## Funções da biblioteca robo_hardware ##
 
 ### Funções de configuração ###
 
@@ -28,14 +28,34 @@ RGB getRGBDireito();
 
 ```
 
-	//A funcao para acionar os motores de locomocao do robo
-	//A funcao recebe um percentual de tensao do motor esquerdo e direito
-	//A funcao so recebe valores que variem de 100 ate -100
-void acionarMotores(float percetualMotorEsquerdo, float percetualMotorDireito);
+### Funções de Acionamento de Motores ###
 
-	//funcao para acionar os servomotores
+* [[ Motores DC | Acionar Motores ]]
+
+```c++
+void acionarMotores(float percetualMotorEsquerdo, float percetualMotorDireito);
+```
+* [[ Servo Motores | Acionar Servo Motores ]]
+
+```c++
 void acionarServoGarra1(float angulo);
 void acionarServoGarra2(float angulo);
+```  
   
+## Estruturas ##
+
+```c++
+struct RGB{
+  int verde;
+  int vermelho;
+  int azul;
+
+};
+
+struct HSV{
+  float h;
+  float s;
+  float v;
+};
   
-  
+```
