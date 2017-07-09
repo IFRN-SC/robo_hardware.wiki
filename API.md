@@ -2,21 +2,30 @@
 
 ### Funções de configuração ###
 
-```c++
-void configurar(bool habilitar_garra=true);
-``` 
+ *  [[configurar() | Configuração]]
+```c++ 
+void configurar(bool habilitar_garra=true); 
+```
 
 ### Funções de leitura de sensores ###
 
-#### Sensores de refletância ####
+* [[Sensores de refletância|Sensor Refletância]] 
+
 ```c++
-int lerSensorDeLinha(int sensor); //recebe um pino analogico (A0, A1, A2 e etc) e retorna um valor de 0 a 1023
-``` 
-```c++
-inline float lerSensorLinhaEsq(){return 100.0 * (lerSensorDeLinha(SENSOR_LINHA_ESQUERDO))	/1013.0;} //retorna um valor de 0 a 100 
+int lerSensorDeLinha(int sensor); 
+float lerSensorLinhaEsq();
+float lerSensorLinhaDir();
+
 ```
+
+* [[Sensores de Cor|Sensor de Cor]] 
+
 ```c++
-inline float lerSensorLinhaDir(){return 100.0 * (lerSensorDeLinha(SENSOR_LINHA_DIREITO))	/1023.0;} //retorna um valor de 0 a 100
+HSV getHSVEsquerdo(); 
+RGB getRGBEsquerdo(); 
+HSV getHSVDireito(); 	
+RGB getRGBDireito(); 	
+
 ```
 
 	//A funcao para acionar os motores de locomocao do robo
@@ -29,9 +38,4 @@ void acionarServoGarra1(float angulo);
 void acionarServoGarra2(float angulo);
   
   
-	//funcoes para trabalhar com os sensores de Cor
-HSV getHSVEsquerdo(); //realiza a leitura do sensor de cor esquerdo e retorna uma estrutura HSV. Ver cor.h
-RGB getRGBEsquerdo(); //realiza a leitura do sensor de cor esquerdo e retorna uma estrutura RGB. Ver cor.h
-HSV getHSVDireito(); 	//realiza a leitura do sensor de cor direito e retorna uma estrutura HSV. Ver cor.h
-RGB getRGBDireito(); 	//realiza a leitura do sensor de cor direito e retorna uma estrutura RGB. Ver cor.h
   
