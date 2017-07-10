@@ -25,6 +25,12 @@ Na figura abaixo é possível observar como deve ser feita a ligação dos motor
 
 ![teste](https://github.com/lennedy/robo_hardware_doc/blob/master/Ponte-H-l298-1024x766_.png)
 
+Já a seguinte figura, ilustra a ligação dos motores com o Arduino utilizando a ponte H HG768. 
+
+![PonteH](https://github.com/IFRN-SC/robo_hardware_doc/blob/master/PonteH.png)
+
+Além das conexões presentes na figura, ainda é necessário que o GND (terra) a alimentação externa seja conectada ao GND do genuíno, pois todos os circuitos devem ter a mesma referência de tensão.
+
 ## Exemplo de utilização ## 
 
 ```c++
