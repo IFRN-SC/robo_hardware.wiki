@@ -1,4 +1,4 @@
-# Acionar motores #
+# Sensor de Sonar #
 
 Esta funcionalidade da biblioteca robo_hardware é implementada pela função:
 
