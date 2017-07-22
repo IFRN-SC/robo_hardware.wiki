@@ -28,6 +28,12 @@ RGB getRGBDireito();
 ```
 #### [[ Sensores de Distância | Sensor Sonar ]] ####
 
+```
+float lerSensorSonarLateral()
+
+float lerSensorSonarFrontal()
+
+```
 
 ### Funções de Acionamento de Motores ###
 
