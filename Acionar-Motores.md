@@ -23,7 +23,7 @@ Para mais informações sobre o funcionamento da ponte H L298 consultar: [link](
 
 Na figura abaixo é possível observar como deve ser feita a ligação dos motores com o Arduino utilizando uma ponte H L298.
 
-![teste](https://github.com/lennedy/robo_hardware_doc/blob/master/Ponte-H-l298-1024x766_.png)
+![teste](https://github.com/IFRN-SC/robo_hardware_doc/blob/master/Ponte-H-l298-1024x766_2.png)
 
 Já a seguinte figura, ilustra a ligação dos motores com o Arduino utilizando a ponte H HG768. 
 
