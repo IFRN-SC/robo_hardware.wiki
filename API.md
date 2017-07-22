@@ -26,6 +26,8 @@ HSV getHSVDireito();
 RGB getRGBDireito(); 	
 
 ```
+#### [[ Sensores de Distância | Sensor Sonar ]] ####
+
 
 ### Funções de Acionamento de Motores ###
 
@@ -34,6 +36,7 @@ RGB getRGBDireito();
 ```c++
 void acionarMotores(float percetualMotorEsquerdo, float percetualMotorDireito);
 ```
+
 #### [[ Servo Motores | Acionar Servo Motores ]] ####
 
 ```c++
