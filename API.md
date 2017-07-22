@@ -28,9 +28,8 @@ RGB getRGBDireito();
 ```
 #### [[ Sensores de Distância | Sensor Sonar ]] ####
 
-```
+```c++
 float lerSensorSonarLateral()
-
 float lerSensorSonarFrontal()
 
 ```
