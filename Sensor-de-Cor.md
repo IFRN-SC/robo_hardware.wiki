@@ -1,5 +1,19 @@
 # Sensor de Cor
 
+## Sistema de cores
+
+Para realizar a leitura dos sensores de cor é necessário que se entenda que existe um sistema de cores que tem por objetivo representar as cores. O principal padrão de cor utilizado é chamado de RGB (Red, Green e Blue) que representa a cor através de 3 cores: o vermelho, o verde e o azul. Com as variações dessas 3 cores é possível representar a leitura de quaisquer cores.   
+
+Além do padrão RGB também é útil o padrão HSV.
+
+1. Matiz (H): Representa a cor com valores de 0º até 360º
+2. Saturação (S): Representa a pureza da cor com valores de 0 até 100
+3. Brilho (V): Representa o brilho de cor com valores de 0 até 100
+
+O principal uso do HSV é na detecção de objetos, características e segmentação de imagens.
+
+##A Biblioteca
+
 Para utilizar a funcionalidade da biblioteca robo_hardware, deve-se utilizar as funções abaixo: 
 
 * `void habilitaTCS34()`
