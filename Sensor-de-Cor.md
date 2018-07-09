@@ -13,7 +13,7 @@ Com a biblioteca é possível utilizar dois tipos diferentes de sensores de cor:
 
 * TCS34725:
 
-![Sensor de cor TCS34725](https://github.com/IFRN-SC/robo_hardware_doc/blob/master/tcs34725.jpg)
+![Sensor de cor TCS34725](https://github.com/IFRN-SC/robo_hardware_doc/blob/master/tcs34725_2.jpg)
 
 * TCS23
 
