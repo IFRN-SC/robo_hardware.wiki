@@ -26,6 +26,8 @@ Segue alguns exemplos de como realizar a instalação da biblioteca pela IDE.
 >2. [[Ler Sensores de Linha (Refletância)| Sensor Refletância]]
 >3. [[Ler Sensores de Distância (Sonar) | Sensor Sonar ]]
 >4. [[Ler Sensores de Cor| Sensor de Cor]]
+>5. [[Ler Sensores IMU| Sensor IMU]]
+
  
 
 
