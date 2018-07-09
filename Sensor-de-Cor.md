@@ -12,7 +12,7 @@ Além do padrão RGB também é útil o padrão HSV.
 
 O principal uso do HSV é na detecção de objetos, características e segmentação de imagens.
 
-##A Biblioteca
+## A Biblioteca
 
 Para utilizar a funcionalidade da biblioteca robo_hardware, deve-se utilizar as funções abaixo: 
 
