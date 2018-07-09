@@ -24,7 +24,7 @@ Por exemplo, se for necessário utilizar o sensor TCS34725 é necessário antes 
 Portanto, para se utilizar cada sensor será necessário antes chamar as funções de configuração abaixo:
 
 * `void habilitaTCS34()`: Habilita a utilização do sensor tcs34725
-* `void habilitaTCS23()`: Habilita a utilização do sensor tcs320
+* `void habilitaTCS23()`: Habilita a utilização do sensor tcs230
 
 Para realizar a leitura dos sensores será necessário utilizar as funções abaixo:
 
