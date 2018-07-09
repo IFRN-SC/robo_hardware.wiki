@@ -16,14 +16,28 @@ Segue o link para ler mais informações sobre [HSV](https://pt.wikipedia.org/wi
 
 ## A Biblioteca
 
-Para utilizar a funcionalidade da biblioteca robo_hardware, deve-se utilizar as funções abaixo: 
+Para utilização da biblioteca é necessário recuperar os valores lidos no sensor de cor, para tanto, 
 
-* `void habilitaTCS34()`
-* `void habilitaTCS23()`
-* `HSV getHSVEsquerdo()`
-* `HSV getHSVDireito()`
-* `RGB getRGBEsquerdo()`
-* `RGB getRGBDireito()`
+A biblioteca pode retornar valores do tipo HSV e RGB e para isso foram criadas duas structs para se retornar os valores nesses formatos.
+
+* HSV
+```c++
+  struct HSV{
+    float h;
+    double s;
+    float v;
+  };
+```
+
+* RGB
+
+```c++
+  struct RGB{
+    int verde;
+    int vermelho;
+    int azul;
+  };
+```
 
 Com a biblioteca é possível utilizar dois tipos diferentes de sensores de cor:
 
