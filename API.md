@@ -5,6 +5,8 @@
 
 ```c++ 
 void configurar(bool habilitar_garra=true); 
+void habilitaTCS34();
+void habilitaTCS23();
 ```
 
 ### Funções de leitura de sensores ### 
@@ -33,6 +35,9 @@ float lerSensorSonarLateral();
 float lerSensorSonarFrontal();
 
 ```
+
+#### [[ Sensor IMU | Sensor IMU ]] ####
+
 
 ### Funções de Acionamento de Motores ###
 
