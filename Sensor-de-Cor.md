@@ -65,6 +65,9 @@ Para realizar a leitura dos sensores será necessário utilizar as funções aba
 
 ## Conexão do Sensor com o Arduino
 
+* tcs34725
+
+![Conexão do arduino com sensor de cor tcs34725](https://github.com/IFRN-SC/robo_hardware_doc/blob/master/arduinio_tcs34725_2.jpg)
 
 ## Exemplo de Utilização
 
