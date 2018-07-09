@@ -41,13 +41,10 @@ A biblioteca pode retornar valores do tipo HSV e RGB e para isso foram criadas d
 
 Com a biblioteca é possível utilizar dois tipos diferentes de sensores de cor:
 
-* TCS34725:
 
-![Sensor de cor TCS34725](https://github.com/IFRN-SC/robo_hardware_doc/blob/master/tcs34725_2.jpg)
-
-* TCS23
-
-![Sensor de cor TCS230](https://github.com/IFRN-SC/robo_hardware_doc/blob/master/tcs230_2.jpg) 
+TCS34725  | TCS230
+--------- | ------
+![Sensor de cor TCS34725](https://github.com/IFRN-SC/robo_hardware_doc/blob/master/tcs34725_2.jpg)  | ![Sensor de cor TCS230](https://github.com/IFRN-SC/robo_hardware_doc/blob/master/tcs230_2.jpg) 
 
 Só é possível utilizar um sensor de cada vez. Para isso é necessário chamar a função de habilitação de cada sensor.
 Por exemplo, se for necessário utilizar o sensor TCS34725 é necessário antes chamar a função `void habilitaTCS34()`
