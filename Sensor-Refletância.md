@@ -40,14 +40,14 @@ O código abaixo tem o objetivo de ligar o led do arduino se o sensor esquerdo v
 
 ```c++
 
-#include <robo_hardware.h>
+#include <robo_hardware2.h>
 #include <Servo.h>
 
 #define LED 13
 #define SEPARACAO_BRANCO_PRETO 45
 
 void setup(){
-  robo.configuracao(false);
+  robo.configurar(false);
   pinMode(LED, OUTPUT);
 }
 
