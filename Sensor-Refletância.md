@@ -48,6 +48,7 @@ O código abaixo tem o objetivo de ligar o led do arduino se o sensor esquerdo v
 
 void setup(){
   robo.configuracao(false);
+  pinMode(LED, OUTPUT);
 }
 
 void loop(){
